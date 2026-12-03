@@ -9,7 +9,7 @@ type Analysis = {
   sections:Record<string,boolean>; similarity:number|null; recommendations:string[];
   disclaimer:string; filename:string; extracted_text_preview:string;
 };
-const API = 'http://localhost:8000';
+const API = 'https://resumetric-api.onrender.com';
 const nav = [
   {name:'Overview', icon:LayoutDashboard}, {name:'Resume Analyzer',icon:FileText},
   {name:'Job Matching',icon:BriefcaseBusiness}, {name:'Skill Gap',icon:Target},
